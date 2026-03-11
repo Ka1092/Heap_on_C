@@ -4,8 +4,8 @@
 #include "heap.h"
 
 int main(void) {
-     freopen("input.txt", "r", stdin);
-     freopen("output.txt", "w", stdout);
+    freopen("input.txt", "r", stdin);
+    freopen("output.txt", "w", stdout);
 
     int N;
     int x;

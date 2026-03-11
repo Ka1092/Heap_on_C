@@ -1,5 +1,4 @@
 #include "heap.h"
-
 #include <stdlib.h>
 
 void heap_init(Heap *h, const int cap) {
